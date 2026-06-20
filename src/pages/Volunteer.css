@@ -1,0 +1,62 @@
+.why-join-heading {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.reason-card {
+  text-align: center;
+  padding: var(--space-4);
+}
+
+.reason-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-2);
+}
+
+.reason-card p {
+  font-size: 0.9rem;
+}
+
+.volunteer-form-section {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--space-7);
+  align-items: start;
+}
+
+.volunteer-form-intro h2 {
+  margin-bottom: var(--space-3);
+}
+
+.volunteer-form-intro p {
+  margin-bottom: var(--space-3);
+}
+
+.form-note {
+  font-size: 0.85rem;
+  font-style: italic;
+  border-left: 3px solid var(--color-accent);
+  padding-left: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .reasons-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .volunteer-form-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+}

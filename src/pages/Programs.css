@@ -1,0 +1,21 @@
+.programs-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.how-we-work {
+  max-width: 760px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.how-we-work h2 {
+  margin-bottom: var(--space-3);
+}
+
+@media (max-width: 760px) {
+  .programs-list {
+    grid-template-columns: 1fr;
+  }
+}

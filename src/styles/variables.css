@@ -1,0 +1,42 @@
+:root {
+  /* Colors - warm, grounded palette fitting a community welfare NGO.
+     Avoiding generic "NGO blue+green" - using a deep teal (trust, calm)
+     paired with a warm amber accent (warmth, hope, "wings/sunrise") */
+  --color-primary: #0f5c5b;
+  --color-primary-dark: #0a4140;
+  --color-primary-light: #e8f2f1;
+  --color-accent: #e2972b;
+  --color-accent-dark: #c47d1a;
+
+  --color-text: #232323;
+  --color-text-muted: #5c5c5c;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f7f6f3;
+  --color-border: #e3e1db;
+
+  --color-success: #1f7a4d;
+  --color-error: #b3261e;
+
+  /* Typography */
+  --font-heading: 'Poppins', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+
+  /* Spacing scale */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.2rem;
+  --space-4: 1.6rem;
+  --space-5: 2.4rem;
+  --space-6: 3.2rem;
+  --space-7: 4.8rem;
+  --space-8: 6.4rem;
+
+  /* Layout */
+  --max-width: 1140px;
+  --radius: 8px;
+  --radius-sm: 4px;
+
+  /* Shadow - kept subtle, used sparingly */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
